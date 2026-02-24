@@ -6,7 +6,7 @@ To develop a Django application to manage an online food delivery platform like 
 
 ## ENTITY RELATIONSHIP DIAGRAM
 
-
+![alt text](image.png)
 
 ## DESIGN STEPS
 
@@ -53,8 +53,7 @@ class EmployeeAdmin(admin.ModelAdmin):
 
 ## OUTPUT
 
-Include the screenshot of your admin page.
-
+![alt text](image-1.png)
 
 ## RESULT
 Thus the program for creating a database using ORM hass been executed successfully
