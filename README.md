@@ -1,12 +1,12 @@
 # Ex01 Django ORM Web Application
-## Date: 
+## Date: 12-202-2025
+
 
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
 ## ENTITY RELATIONSHIP DIAGRAM
-
-![alt text](image.png)
+![alt text](<Screenshot 2026-02-24 190208.png>)
 
 ## DESIGN STEPS
 
@@ -52,8 +52,6 @@ class EmployeeAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-
-![alt text](image-1.png)
-
+![alt text](<Screenshot 2026-02-24 190026.png>)
 ## RESULT
 Thus the program for creating a database using ORM hass been executed successfully
