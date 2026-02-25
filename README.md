@@ -5,8 +5,8 @@
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
 ## ENTITY RELATIONSHIP DIAGRAM
+<img width="1465" height="530" alt="Screenshot 2026-02-24 190208" src="https://github.com/user-attachments/assets/6c2f3489-48f8-482b-8d3f-4c014bd368ce" />
 
-![alt text](image-1.png)
 
 ## DESIGN STEPS
 
@@ -52,8 +52,8 @@ class EmployeeAdmin(admin.ModelAdmin):
 ```
 
 ## OUTPUT
+<img width="1471" height="688" alt="Screenshot 2026-02-24 190026" src="https://github.com/user-attachments/assets/eb3df989-f500-4ed3-9131-2725182379ea" />
 
-![alt text](image.png)
 
 ## RESULT
 Thus the program for creating a database using ORM hass been executed successfully
